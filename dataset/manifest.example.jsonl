@@ -1,0 +1,2 @@
+{"id": "ui-001", "image": "samples/example_ok.png", "expected": {"truncated": false, "overlap": false, "has_error_badge": false}, "note": "正常卡片排版样例"}
+{"id": "ui-002", "image": "samples/example_err.png", "expected": {"truncated": false, "overlap": false, "has_error_badge": true}, "note": "含红色错误状态标签样例"}
