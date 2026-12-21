@@ -1,0 +1,8 @@
+{"id": "zh-001", "image": "samples/chinese_ui/zh-001.png", "expected": {"truncated": false, "overlap": false, "has_error_badge": false}, "note": "正常中文卡片"}
+{"id": "zh-002", "image": "samples/chinese_ui/zh-002.png", "expected": {"truncated": false, "overlap": false, "has_error_badge": true}, "note": "正常排版+红色错误/失败徽章"}
+{"id": "zh-003", "image": "samples/chinese_ui/zh-003.png", "expected": {"truncated": true, "overlap": false, "has_error_badge": false}, "note": "右侧文字被硬截断+省略号"}
+{"id": "zh-004", "image": "samples/chinese_ui/zh-004.png", "expected": {"truncated": false, "overlap": true, "has_error_badge": false}, "note": "蓝/橙双按钮明显重叠"}
+{"id": "zh-005", "image": "samples/chinese_ui/zh-005.png", "expected": {"truncated": true, "overlap": true, "has_error_badge": false}, "note": "截断+按钮重叠"}
+{"id": "zh-006", "image": "samples/chinese_ui/zh-006.png", "expected": {"truncated": true, "overlap": false, "has_error_badge": true}, "note": "截断+红色错误/失败徽章"}
+{"id": "zh-007", "image": "samples/chinese_ui/zh-007.png", "expected": {"truncated": false, "overlap": true, "has_error_badge": true}, "note": "按钮重叠+红色错误/失败徽章"}
+{"id": "zh-008", "image": "samples/chinese_ui/zh-008.png", "expected": {"truncated": true, "overlap": true, "has_error_badge": true}, "note": "三类缺陷同时出现"}
