@@ -1,0 +1,8 @@
+{"id": "syn-001", "image": "samples/generated/syn-001.png", "expected": {"truncated": false, "overlap": false, "has_error_badge": false}, "note": "正常暖纸卡片"}
+{"id": "syn-002", "image": "samples/generated/syn-002.png", "expected": {"truncated": false, "overlap": false, "has_error_badge": true}, "note": "正常排版但右上角红色报错徽章"}
+{"id": "syn-003", "image": "samples/generated/syn-003.png", "expected": {"truncated": true, "overlap": false, "has_error_badge": false}, "note": "正文行向右溢出卡片边界（模拟截断）"}
+{"id": "syn-004", "image": "samples/generated/syn-004.png", "expected": {"truncated": false, "overlap": true, "has_error_badge": false}, "note": "双按钮水平与垂直重叠"}
+{"id": "syn-005", "image": "samples/generated/syn-005.png", "expected": {"truncated": true, "overlap": true, "has_error_badge": false}, "note": "截断叠加按钮重叠"}
+{"id": "syn-006", "image": "samples/generated/syn-006.png", "expected": {"truncated": true, "overlap": false, "has_error_badge": true}, "note": "截断叠加红色报错徽章"}
+{"id": "syn-007", "image": "samples/generated/syn-007.png", "expected": {"truncated": false, "overlap": true, "has_error_badge": true}, "note": "按钮重叠叠加红色报错徽章"}
+{"id": "syn-008", "image": "samples/generated/syn-008.png", "expected": {"truncated": true, "overlap": true, "has_error_badge": true}, "note": "三类缺陷同时出现"}

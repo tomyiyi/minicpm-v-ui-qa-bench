@@ -12,15 +12,27 @@
 | 状态徽章一致性 | 核对截图内红/绿状态灯与报错文字是否自洽 | 精确匹配率 |
 | 推理时延与成本 | 端到端响应延迟（ms）与 Token 消耗 | P50 / P95 时延 |
 
-## 运行评测脚本
+## 快速运行与复现
 ```bash
+# 1. 一键生成 8 张零依赖合成 UI 质检测试样本（纯标准库 PNG 生成）
+python3 scripts/generate_synthetic_dataset.py
+
+# 2. 离线管道自检（无需 API Key）
+python3 eval/run_bench.py --dataset dataset/manifest.synthetic.jsonl --dry-run --report-md reports/dry_run.md
+
+# 3. 连接真实 ModelBest API 评测
 export MODELBEST_API_KEY="your_api_key_here"
-python3 eval/run_bench.py --dataset dataset/manifest.example.jsonl --models MiniCPM-V-4.7-1B,MiniCPM-V-4.7-35B-A3B
+python3 eval/run_bench.py --dataset dataset/manifest.synthetic.jsonl --models MiniCPM-V-4.7-1B,MiniCPM-V-4.7-35B-A3B --report-md reports/latest.md
+
+# 4. 单元测试
+python3 -m unittest discover -s tests -v
 ```
 
 ## 目录结构
-- `eval/run_bench.py`：可复现评测驱动脚本（输出 JSONL 指标与时延统计）
-- `dataset/manifest.example.jsonl`：脱敏样例标注规范（真实截图需自行脱敏后放入）
+- `eval/run_bench.py`：可复现评测驱动脚本（Precision / Recall / F1 / P50 / P95 / Markdown 报告 / `--dry-run`）
+- `scripts/generate_synthetic_dataset.py`：零依赖 PNG 合成数据集生成器（覆盖截断、按钮重叠、报错徽章组合）
+- `dataset/manifest.example.jsonl`：脱敏样例标注规范
+- `tests/test_bench.py`：指标计算、JSON 容错提取与样本生成单元测试
 
 ## 致谢
 感谢 OpenBMB 社区与面壁书院提供火种计划学术赛道支持。
